@@ -4,3 +4,4 @@ keystore.properties
 .env
 .env.*
 secrets.properties
+.playwright-cli/

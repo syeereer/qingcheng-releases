@@ -1,11 +1,14 @@
 {
   "schemaVersion": 1,
-  "published": false,
-  "versionCode": 0,
-  "versionName": "0.0.0",
-  "minSupportedVersionCode": 0,
-  "publishedAt": null,
-  "releaseNotes": "轻秤尚未发布第一个 APK。",
-  "sha256": null,
-  "apkUrls": []
+  "published": true,
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "minSupportedVersionCode": 1,
+  "publishedAt": "2026-12-07T18:29:34+08:00",
+  "releaseNotes": "首个公开版本：支持饮食、体重、运动记录，Health Connect 步数同步，AI 自然语言解析，模型列表选择与应用内更新。",
+  "sha256": "4bab8ec28048b7f627bc0ea894fa9fd6ee22aef647b2d22defef0d7516979732",
+  "apkUrls": [
+    "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk",
+    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk"
+  ]
 }

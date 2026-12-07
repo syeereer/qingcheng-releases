@@ -6,12 +6,17 @@
 
 ## 当前状态
 
-轻秤尚未发布第一个 APK。
+轻秤 `v0.1.2` 已发布，适用于 Android 14 及以上设备。
 
 ## 下载
 
-- Gitee Releases：`https://gitee.com/dadikaihua/qingcheng-releases/releases`
-- GitHub Releases：`https://github.com/syeereer/qingcheng-releases/releases`
+- Gitee：`https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk`
+- GitHub：`https://github.com/syeereer/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk`
+- 版本：`0.1.2`
+- 版本号：`3`
+- SHA-256：`4bab8ec28048b7f627bc0ea894fa9fd6ee22aef647b2d22defef0d7516979732`
+
+建议优先使用 Gitee 下载；无法访问时可切换 GitHub。
 
 ## App 内更新
 
@@ -30,7 +35,7 @@ Android 要求用户最后确认一次安装，普通侧载 App 不能绕过该�
 - 包名固定为 `com.qingcheng.app`。
 - 所有版本必须使用同一份 release keystore 签名。
 - 每次发布必须增加 `versionCode`。
-- APK 文件名格式为 `qingcheng-<versionName>-arm64.apk`。
+- APK 文件名格式为 `qingcheng-<versionName>.apk`。
 - APK 上传到 Gitee 和 GitHub Releases，不提交到 Git 仓库。
 - 发布后更新 `latest.json`，并同时提供两个下载地址。
 - API Key、签名文件、签名密码和模型配置不得进入任何仓库。
