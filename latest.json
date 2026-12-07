@@ -8,6 +8,6 @@
   "releaseNotes": "一键更新真机测试版本。",
   "sha256": "a17625a3bc836010dd56da33b99ae857243eeb379008a8a518dd6012ec9e9287",
   "apkUrls": [
-    "https://gitee.com/dadikaihua/qingcheng-releases/raw/main/releases/qingcheng-0.1.1-test.apk"
+    "https://tencent-dsh.tailb17d6a.ts.net:8446/qingcheng-update.apk"
   ]
 }
