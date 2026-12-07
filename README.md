@@ -40,5 +40,5 @@ Android 要求用户最后确认一次安装，普通侧载 App 不能绕过该�
 `latest.json` 的结构和客户端处理规则见：
 
 ```text
-docs/UPDATE_PROTOCOL.md
+UPDATE_PROTOCOL.md
 ```
