@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "published": false,
-  "versionCode": 0,
-  "versionName": "0.0.0",
-  "minSupportedVersionCode": 0,
-  "publishedAt": null,
-  "releaseNotes": "轻秤尚未发布第一个 APK。",
-  "sha256": null,
-  "apkUrls": []
+  "published": true,
+  "versionCode": 2,
+  "versionName": "0.1.1-test",
+  "minSupportedVersionCode": 1,
+  "publishedAt": "2026-12-07T14:30:00+08:00",
+  "releaseNotes": "一键更新真机测试版本。",
+  "sha256": "a17625a3bc836010dd56da33b99ae857243eeb379008a8a518dd6012ec9e9287",
+  "apkUrls": [
+    "https://gitee.com/dadikaihua/qingcheng-releases/raw/main/releases/qingcheng-0.1.1-test.apk"
+  ]
 }
