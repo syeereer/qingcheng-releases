@@ -11,7 +11,7 @@
 ## 下载
 
 - Gitee Releases：`https://gitee.com/dadikaihua/qingcheng-releases/releases`
-- GitHub Releases：`https://github.com/sy758804638-star/qingcheng-releases/releases`
+- GitHub Releases：`https://github.com/syeereer/qingcheng-releases/releases`
 
 ## App 内更新
 

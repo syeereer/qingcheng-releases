@@ -9,7 +9,7 @@ Primary:
 https://gitee.com/dadikaihua/qingcheng-releases/raw/main/latest.json
 
 Fallback:
-https://raw.githubusercontent.com/sy758804638-star/qingcheng-releases/main/latest.json
+https://raw.githubusercontent.com/syeereer/qingcheng-releases/main/latest.json
 ```
 
 App 按顺序请求清单。第一个成功且通过 JSON 校验的响应生效。
@@ -28,7 +28,7 @@ App 按顺序请求清单。第一个成功且通过 JSON 校验的响应生效�
   "sha256": "64位小写SHA256",
   "apkUrls": [
     "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0-arm64.apk",
-    "https://github.com/sy758804638-star/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0-arm64.apk"
+    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0-arm64.apk"
   ]
 }
 ```
