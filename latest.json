@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "published": true,
-  "versionCode": 3,
-  "versionName": "0.1.2",
+  "versionCode": 4,
+  "versionName": "0.1.3",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-07T18:29:34+08:00",
-  "releaseNotes": "首个公开版本：支持饮食、体重、运动记录，Health Connect 步数同步，AI 自然语言解析，模型列表选择与应用内更新。",
-  "sha256": "4bab8ec28048b7f627bc0ea894fa9fd6ee22aef647b2d22defef0d7516979732",
+  "publishedAt": "2026-12-08T09:49:37+08:00",
+  "releaseNotes": "设置页交互补齐：身体资料与减重目标可编辑，新增关于页；减重速度默认 0.5 kg/周，可按 0.1 kg/周加减；新安装不再预填身体资料和模型地址；健康同步文案兼容多品牌安卓设备。",
+  "sha256": "a8833136d99881e1de322f9a29cacb0ce84640543a2f31e5619ae7d0ec56f061",
   "apkUrls": [
-    "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk",
-    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.1.2/qingcheng-0.1.2.apk"
+    "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.1.3/qingcheng-0.1.3.apk",
+    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.1.3/qingcheng-0.1.3.apk"
   ]
 }
