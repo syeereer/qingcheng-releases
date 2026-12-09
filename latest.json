@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "published": true,
-  "versionCode": 5,
-  "versionName": "0.2.0",
+  "versionCode": 6,
+  "versionName": "0.2.1",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-09T13:24:13+08:00",
-  "releaseNotes": "新增每餐食材明细，可编辑、补加、删除，并支持旧餐重新识别；新增饮食总结页，支持 7/30/90 天食材累计、每周 AI 口味偏好、手动修正和健康替换建议；下一餐支持库存范围、饮食偏好、多套成品菜组合、单选和生成后继续调整。",
-  "sha256": "1f23793eccbaf079a876747191f111823160b3c694c78d23e65a1c44da3386bf",
+  "publishedAt": "2026-12-09T15:39:43+08:00",
+  "releaseNotes": "更新时显示真实下载百分比、已下载大小和总大小；下载完成后展示校验状态，校验通过后交给 Android 系统安装器。",
+  "sha256": "9be1aced338b8d153c214769d7fe213c331f1eacae4c8ca04f880fb515b6b2bc",
   "apkUrls": [
-    "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0.apk",
-    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0.apk"
+    "https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.2.1/qingcheng-0.2.1.apk",
+    "https://github.com/syeereer/qingcheng-releases/releases/download/v0.2.1/qingcheng-0.2.1.apk"
   ]
 }
