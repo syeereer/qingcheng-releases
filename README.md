@@ -6,15 +6,15 @@
 
 ## 当前状态
 
-轻秤 `v0.1.3` 已发布，适用于 Android 14 及以上设备。
+轻秤 `v0.2.0` 已发布，适用于 Android 14 及以上设备。
 
 ## 下载
 
-- Gitee：`https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.1.3/qingcheng-0.1.3.apk`
-- GitHub：`https://github.com/syeereer/qingcheng-releases/releases/download/v0.1.3/qingcheng-0.1.3.apk`
-- 版本：`0.1.3`
-- 版本号：`4`
-- SHA-256：`a8833136d99881e1de322f9a29cacb0ce84640543a2f31e5619ae7d0ec56f061`
+- Gitee：`https://gitee.com/dadikaihua/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0.apk`
+- GitHub：`https://github.com/syeereer/qingcheng-releases/releases/download/v0.2.0/qingcheng-0.2.0.apk`
+- 版本：`0.2.0`
+- 版本号：`5`
+- SHA-256：`1f23793eccbaf079a876747191f111823160b3c694c78d23e65a1c44da3386bf`
 
 建议优先使用 Gitee 下载；无法访问时可切换 GitHub。
 
